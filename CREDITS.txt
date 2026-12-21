@@ -1,0 +1,2 @@
+Footstep recording: "walking.ogg" from Kenney's Starter-Kit-FPS (https://github.com/KenneyNL/Starter-Kit-FPS),
+MIT licence, Copyright (c) Kenney. Changed: converted to mono WAV and made louder. Licence text: KENNEY-LICENSE.txt
